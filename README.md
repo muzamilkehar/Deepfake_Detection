@@ -119,6 +119,7 @@ The core logic is written inside the notebook
   Model         Accuracy   Precision   Recall   F1-Score   AUC Score
   ------------- ---------- ----------- -------- ---------- -----------
   Custom CNN    0.8825     0.9116      0.8933   0.9024     0.9487
+  
   MobileNetV2   0.8582     0.8898      0.8750   0.8824     0.9464
 
 ------------------------------------------------------------------------
